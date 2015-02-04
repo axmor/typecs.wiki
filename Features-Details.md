@@ -1,7 +1,3 @@
-## Table Of Content
-
-[TOC]
-
 ## Debug Support
 ![debug1.png](img/debug1.png)
 
