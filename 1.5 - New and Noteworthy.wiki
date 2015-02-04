@@ -1,0 +1,5 @@
+= v1.5 - New and Noteworthy =
+
+| **Add TypeScript Definition from Catalog** | You can quickly add a definition to your project and source code by pressing {{{Ctrl + Shift + D}}} in TypeScript Editor. \\ \\{{img/01_add_definition.png}} |
+| **TypeScript Perspective** | The IDE provides a special TypeScript perspective with predefined layout for TypeScript coding. \\ \\ {{img/02_ts_perspective.png}}|
+

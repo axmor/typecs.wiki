@@ -1,0 +1,7 @@
+= v2.0 - New and Noteworthy =
+In this release we introduce initial version of debug support for TypeScript development.
+{{img/debug1.png|debug1.png}}
+| **Add TypeScript Debug for Standalone NodeJS mode** | {{img/standalone.png|standalone.png}} |
+| **Add TypeScript Debug for WebKit remote mode** | {{img/web_remote.png|web_remote.png}}|
+| **Resolved Variables Display** | {{img/variables.png}} |
+
