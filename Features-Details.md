@@ -42,7 +42,7 @@ To enable code compilation select **Configure → Add TypeScript Support** in th
 
 Now you need to configure TypeScript compiler settings in the project properties:
 
-![3336663603-02_build_settings.png](img/3336663603-02_build_settings.png)
+![3336663603-02_build_settings.png](img/02_build_settings.png)
 
 Now your TypeScript code can be compiled. If there are any compilation errors, you will see them in the **Problems View**:
 
