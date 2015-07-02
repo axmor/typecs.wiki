@@ -1,6 +1,6 @@
 = v3.0 - New and Noteworthy =
 | **Add TypeScript 1.3 Support**| |
-| **Mark Occurrences** \\ //Mark Occurrences// mode can be toggled from toolbar menu or by pressing {{{Alt+Shift+O}}}. The IDE will highlight all occurrences of the selected keyword in the active editor tab. | {{https://bitbucket.org/repo/eRnj8G/images/3648615051-3_0_mark_occurence.png|3_0_mark_occurence.png}} |
+| **Mark Occurrences** \\ //Mark Occurrences// mode can be toggled from toolbar menu or by pressing {{{Alt+Shift+O}}}. The IDE will highlight all occurrences of the selected keyword in the active editor tab. | {{img/3648615051-3_0_mark_occurence.png|3_0_mark_occurence.png}} |
 | **Real-time Semantic Diagnostics** \\ The IDE will perform semantic diagnostics over the file being edited and highlight errors in the active editor tab. | |
 | **Syntax Highlight Preferences** \\ In this release we added IDE preferences to configure syntax highlighting. | {{https://bitbucket.org/repo/eRnj8G/images/3687536706-3_0_syntax_pref.png|3_0_syntax_pref.png}}|
 | **Dark Theme Support** \\ It is possible now to use //Eclipse Dark Theme// with [[Eclipse Color Themes|http://eclipsecolorthemes.org/]]. | {{https://bitbucket.org/repo/eRnj8G/images/515978693-3_0_dark_theme.png|3_0_dark_theme.png}} |
