@@ -10,6 +10,7 @@
 
 # New and Noteworthy
 
+* [v4.0 - New and Noteworthy](4.0 - New and Noteworthy) 
 * [v3.0 - New and Noteworthy](3.0 - New and Noteworthy) 
 * [v2.0 - New and Noteworthy](2.0 - New and Noteworthy) 
 * [v1.5 - New and Noteworthy](1.5 - New and Noteworthy) 
