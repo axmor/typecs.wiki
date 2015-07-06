@@ -1,0 +1,6 @@
+= v4.0 - New and Noteworthy =
+| **Add TypeScript 1.5 Support**| |
+| **TBD** | |
+| **TBD** | |
+| **TBD** | |
+| **TBD** | |
