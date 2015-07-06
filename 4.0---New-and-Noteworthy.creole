@@ -1,5 +1,9 @@
 = v4.0 - New and Noteworthy =
 | **Add TypeScript 1.5 Support**| |
+| **Context Information** | |
+| **Quick Rename** | Press Ctrl+2 R for inplace quick rename |
+| **Semantic Highlight* | |
+| **Typescript Console** | |
 | **TBD** | |
 | **TBD** | |
 | **TBD** | |
