@@ -1,5 +1,5 @@
 = v4.0 - New and Noteworthy =
-| **Add TypeScript 1.5 Support** \\ In this release the latest 1.5 version of TypeScript language is available. Building your project from {{{tsconfig.json}}} file is supported.| https://github.com/Microsoft/TypeScript/wiki/What%27s-new-in-TypeScript |
+| **Add TypeScript 1.5 Support** \\ In this release the latest version (1.5) of TypeScript language is available. Building your project from {{{tsconfig.json}}} file is supported.| https://github.com/Microsoft/TypeScript/wiki/What%27s-new-in-TypeScript |
 | **Context Information** \\ Press {{{Ctrl+Shift+Space}}} to display additional information about method parameters. | {{img/4_0_context_info.png|4_0_context_info.png}} |
 | **Quick Rename** \\ Press {{{Ctrl+2 R}}} for in-place quick rename. | {{img/4_0_quick_rename.png|4_0_quick_rename.png}} |
 | **Semantic Highlighting** \\ In this release syntax highlighting was improved and new keywords were added (Classes, Interfaces etc.). | {{img/4_0_syntax_highlight.png|4_0_syntax_highlight.png}} |
